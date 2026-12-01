@@ -1,15 +1,16 @@
 # Full Lens (`full-lens`)
 
-> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around four practical engineering guardrails.
+> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around five practical engineering guardrails.
 >
-> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块或技术选型前，用 4 条清晰克制的工程护栏避免盲目造轮子、过度设计与不可维护的改动。
+> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块、技术选型或接手半成品前，用 5 条清晰克制的工程护栏避免盲目造轮子、沉没成本陷阱、过度设计与不可维护的改动。
 
 ## Core Principles
 
 1. **Check Existing Solutions First（先查现成方案）** — Survey mature open-source libraries, standard protocols, and built-in project capabilities before building from scratch.
 2. **Simplicity & Minimal End-to-End Loop（简洁优先与最小闭环）** — Ship the smallest runnable end-to-end version before expanding horizontally or adding speculative abstractions.
 3. **Explicit Trade-offs & Risk Surfacing（对齐假设与关键风险）** — Ask only 1–3 decision-changing questions with clear defaults, and proactively call out one hidden risk.
-4. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
+4. **Audit Past & Foresee Future（审过去与看未来）** — Reject sunk-cost bias on half-built projects (propose rebuild vs. patch with migration/rollback when foundations are broken) and preserve clean boundaries for a broader/global optimum.
+5. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
 
 ---
 

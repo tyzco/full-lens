@@ -1,6 +1,6 @@
 ---
 name: full-lens
-description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新功能、新模块或技术选型前提供 4 条基础工程与决策护栏——先查现成方案再动手、简洁优先先跑通最小闭环、主动提示关键风险与默认建议、保持人类可读规范并经真实入口验证。Use before building a new feature or making a technical choice to avoid reinventing the wheel, over-engineering, and unverified changes.
+description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新功能、新模块、技术选型或接手半成品前提供 5 条基础工程与决策护栏——先查现成方案再动手、审过去敢推倒重来且看未来求全局最优、简洁优先先跑通最小闭环、主动提示关键风险与默认建议、保持人类可读规范并经真实入口验证。Use before building, refactoring, or taking over a feature or architecture choice to avoid reinventing the wheel, sunk-cost traps, over-engineering, and unverified changes.
 ---
 
 # full-lens · 考虑一切再动手
@@ -22,7 +22,12 @@ description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新�
 - 遇到影响走向的不确定性时先提问确认，每次仅提 1–3 个真正改变决策的问题，并附带清晰利弊与默认推荐。
 - 主动提醒 1 个容易忽略的隐性风险（如维护成本、兼容性、权限或数据安全），帮助做明智取舍。
 
-## 4. 人类可读规范与真实入口验证
+## 4. 审过去与看未来（破沉没成本，求全局最优）
+
+- **审过去，敢于推倒重来**：接手做到一半的项目时，不把历史实现默认当成不可动摇的前提；若原架构/交互明显不合理、继续打补丁只会陷入狭窄局部最优，直接给出「原地修补 vs 推倒替换（含迁移与回滚）」对照，等用户拍板后再改。
+- **看未来，留演进边界**：决策时兼顾后续 1–2 个演进周期的扩展与维护成本，在核心接口留出干净边界，用长远眼光求全局或更大范围的局部最优，同时不在当前版本过度工程。
+
+## 5. 人类可读规范与真实入口验证
 
 - 保持清晰模块边界、直白命名与外科手术式干净改动，确保后续人工开发者可直接复核与维护。
 - 实施完成后必须通过正常使用入口与自动化检查（构建/单测/关键路径）验证结果，如实说明已验证项与剩余风险。
