@@ -1,0 +1,41 @@
+# Full Lens (`full-lens`)
+
+> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around four practical engineering guardrails.
+>
+> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块或技术选型前，用 4 条清晰克制的工程护栏避免盲目造轮子、过度设计与不可维护的改动。
+
+## Core Principles
+
+1. **Check Existing Solutions First（先查现成方案）** — Survey mature open-source libraries, standard protocols, and built-in project capabilities before building from scratch.
+2. **Simplicity & Minimal End-to-End Loop（简洁优先与最小闭环）** — Ship the smallest runnable end-to-end version before expanding horizontally or adding speculative abstractions.
+3. **Explicit Trade-offs & Risk Surfacing（对齐假设与关键风险）** — Ask only 1–3 decision-changing questions with clear defaults, and proactively call out one hidden risk.
+4. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
+
+---
+
+## Quick Install
+
+### One-line install (`skills.sh`)
+
+```bash
+npx skills add tyzco/full-lens --skill full-lens
+```
+
+### Manual install
+
+Copy [`skills/full-lens/`](skills/full-lens/) into your agent's skills directory:
+
+| Client | Install Path |
+| --- | --- |
+| Google Antigravity | `~/.agents/skills/full-lens/SKILL.md` |
+| Claude Code | `~/.claude/skills/full-lens/SKILL.md` |
+| Codex | `~/.agents/skills/full-lens/SKILL.md` |
+| Other [Agent Skills](https://agentskills.io/specification) clients | `<skills-dir>/full-lens/SKILL.md` |
+
+---
+
+> Advanced domain packs and Pro workflows are maintained privately.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
