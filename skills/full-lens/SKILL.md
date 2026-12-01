@@ -1,6 +1,6 @@
 ---
 name: full-lens
-description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新功能、新模块、技术选型或接手半成品前提供 5 条基础工程与决策护栏——先查现成方案再动手、审过去敢推倒重来且看未来求全局最优、简洁优先先跑通最小闭环、主动提示关键风险与默认建议、保持人类可读规范并经真实入口验证。Use before building, refactoring, or taking over a feature or architecture choice to avoid reinventing the wheel, sunk-cost traps, over-engineering, and unverified changes.
+description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新功能、新模块、技术选型或接手半成品前提供 6 条基础工程与决策护栏——先查现成方案再动手、审过去敢推倒重来且看未来求全局最优、简洁优先先跑通最小闭环、坚持真实公开数据与主动人机求助（严禁编造占位）、主动提示关键风险与默认建议、保持人类可读规范并经真实入口验证。Use before building, refactoring, or taking over a feature or architecture choice to avoid reinventing the wheel, sunk-cost traps, fabricated mock data, over-engineering, and unverified changes.
 ---
 
 # full-lens · 考虑一切再动手
@@ -27,7 +27,12 @@ description: 全视镜决策技能（Full-Lens Decision Skill）：在开始新�
 - **审过去，敢于推倒重来**：接手做到一半的项目时，不把历史实现默认当成不可动摇的前提；若原架构/交互明显不合理、继续打补丁只会陷入狭窄局部最优，直接给出「原地修补 vs 推倒替换（含迁移与回滚）」对照，等用户拍板后再改。
 - **看未来，留演进边界**：决策时兼顾后续 1–2 个演进周期的扩展与维护成本，在核心接口留出干净边界，用长远眼光求全局或更大范围的局部最优，同时不在当前版本过度工程。
 
-## 5. 人类可读规范与真实入口验证
+## 5. 真实数据锚定与主动人机求助
+
+- **拒绝编造与玩具占位**：优先接入真实公开数据集、在线真实接口与现实中可核查的实体/文献（作者、时间与来源须真实可查），严禁靠 AI 编造假数据假装跑通端到端；暂缺真实源时须显式标注，不暗中 mock 蒙混。
+- **遇现实壁垒主动求助并简化操作**：需要注册账号、申请 API Key、授权登录或提供真实样本时，直接向用户求助并压缩成 1–3 步极简指引（直达链接 + 最小权限 + 填入位置），配合适度精准反问实现高效人机协作。
+
+## 6. 人类可读规范与真实入口验证
 
 - 保持清晰模块边界、直白命名与外科手术式干净改动，确保后续人工开发者可直接复核与维护。
 - 实施完成后必须通过正常使用入口与自动化检查（构建/单测/关键路径）验证结果，如实说明已验证项与剩余风险。

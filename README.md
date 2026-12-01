@@ -1,8 +1,8 @@
 # Full Lens (`full-lens`)
 
-> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around five practical engineering guardrails.
+> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around six practical engineering guardrails.
 >
-> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块、技术选型或接手半成品前，用 5 条清晰克制的工程护栏避免盲目造轮子、沉没成本陷阱、过度设计与不可维护的改动。
+> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块、技术选型或接手半成品前，用 6 条清晰克制的工程护栏避免盲目造轮子、沉没成本陷阱、假数据自嗨、过度设计与不可维护的改动。
 
 ## Core Principles
 
@@ -10,7 +10,8 @@
 2. **Simplicity & Minimal End-to-End Loop（简洁优先与最小闭环）** — Ship the smallest runnable end-to-end version before expanding horizontally or adding speculative abstractions.
 3. **Explicit Trade-offs & Risk Surfacing（对齐假设与关键风险）** — Ask only 1–3 decision-changing questions with clear defaults, and proactively call out one hidden risk.
 4. **Audit Past & Foresee Future（审过去与看未来）** — Reject sunk-cost bias on half-built projects (propose rebuild vs. patch with migration/rollback when foundations are broken) and preserve clean boundaries for a broader/global optimum.
-5. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
+5. **Real-World Data & Active Human Handoff（真实数据与主动人机求助）** — Ground projects in real public datasets, live APIs, and verifiable citations/entities instead of AI-fabricated mocks; proactively ask the user for help with a simplified 1–3 step guide whenever signup, API keys, or real-world access are needed.
+6. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
 
 ---
 
