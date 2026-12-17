@@ -1,20 +1,14 @@
 # Full Lens (`full-lens`)
 
-> **Think clearly before writing code** — A lightweight decision-making skill for AI coding agents built around seven practical engineering guardrails.
+> Reuse existing solutions, explore ambitious alternatives, and measure the full user journey before switching.
 >
-> 全视镜决策技能 —— **考虑一切再动手**：在开始新功能、新模块、技术选型或接手半成品前，用 7 条清晰克制的工程护栏避免盲目造轮子、沉没成本陷阱、假数据自嗨、过度设计与不可维护的改动。
+> 先查现成方案，敢于提出高目标，用完整用户路径验证收益。
 
-## Core Principles
+## 许愿式编程
 
-1. **Check Existing Solutions First（先查现成方案）** — Survey mature open-source libraries, standard protocols, and built-in project capabilities before building from scratch.
-2. **Unconventional Shortcuts First（先看能不能「邪修」省成本）** — Before heavy engineering, check if the simplest built-in setting, keybind/config tweak, tool combination, or 5-minute script achieves the goal safely at a fraction of the time and cost (with clear boundaries and a clean fallback path).
-3. **Simplicity & Minimal End-to-End Loop（简洁优先与最小闭环）** — Ship the smallest runnable end-to-end version before expanding horizontally or adding speculative abstractions.
-4. **Explicit Trade-offs & Risk Surfacing（对齐假设与关键风险）** — Ask only 1–3 decision-changing questions with clear defaults, and proactively call out one hidden risk.
-5. **Audit Past & Foresee Future（审过去与看未来）** — Reject sunk-cost bias on half-built projects (propose rebuild vs. patch with migration/rollback when foundations are broken) and preserve clean boundaries for a broader/global optimum.
-6. **Real-World Data & Active Human Handoff（真实数据与主动人机求助）** — Ground projects in real public datasets, live APIs, and verifiable citations/entities instead of AI-fabricated mocks; proactively ask the user for help with a simplified 1–3 step guide whenever signup, API keys, or real-world access are needed.
-7. **Human-Reviewable Code & Real Verification（人类可读与入口验证）** — Keep module boundaries clean and diffs surgical for human reviewers, then verify through real entry points.
+复杂任务从提速 100 倍、代码减 90% 且功能全留、提前排查缺陷、无限资源重设计、顶级工程评审中挑最相关的挑战。明确的小改直接验证。
 
----
+例如，假设导出用时 10 秒，排序只占 0.2 秒。即使排序耗时降到零，整次导出仍需 9.8 秒。下一步该测剩下的 9.8 秒，找出哪些工作可以省掉。若用户指定必须快 100 倍，验收线仍是 0.1 秒。
 
 ## 什么时候值得换方案
 
